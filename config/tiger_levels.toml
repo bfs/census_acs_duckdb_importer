@@ -1,0 +1,124 @@
+# TIGER Summary Level Configuration
+# This file controls which TIGER geographic levels are downloaded and imported
+# Comment out levels you don't want to download (prefix with #)
+# Uncomment levels you want to download (remove the # prefix)
+
+# Summary Level 020 - Region
+#region = { code = "020", name = "Region", tiger_file = "REGION" }
+
+# Summary Level 030 - Division  
+#division = { code = "030", name = "Division", tiger_file = "DIVISION" }
+
+# Summary Level 040 - State
+state = { code = "040", name = "State", tiger_file = "STATE" }
+
+# Summary Level 050 - State-County
+county = { code = "050", name = "State-County", tiger_file = "COUNTY" }
+
+# Summary Level 060 - State-County-County Subdivision
+#cousub = { code = "060", name = "State-County-County Subdivision", tiger_file = "COUSUB" }
+
+# Summary Level 067 - State-County-County Subdivision-Subminor Civil Division
+#submcd = { code = "067", name = "State-County-County Subdivision-Subminor Civil Division", tiger_file = "SUBMCD" }
+
+# Summary Level 140 - State-County-Census Tract
+tract = { code = "140", name = "State-County-Census Tract", tiger_file = "TRACT" }
+
+# Summary Level 150 - State-County-Census Tract-Block Group
+bg = { code = "150", name = "State-County-Census Tract-Block Group", tiger_file = "BG" }
+
+# Summary Level 160 - State-Place
+# place = { code = "160", name = "State-Place", tiger_file = "PLACE" }
+
+# Summary Level 170 - State-Consolidated City
+#concity = { code = "170", name = "State-Consolidated City", tiger_file = "CONCITY" }
+
+# Summary Level 230 - State-Alaska Native Regional Corporation
+#aiannh = { code = "230", name = "State-Alaska Native Regional Corporation", tiger_file = "AIANNH" }
+
+# Summary Level 250 - American Indian Area/Alaska Native Area/Hawaiian Home Land
+#aiannh = { code = "250", name = "American Indian Area/Alaska Native Area/Hawaiian Home Land", tiger_file = "AIANNH" }
+
+# Summary Level 251 - American Indian Area-Tribal Subdivision/Remainder
+#aitsn = { code = "251", name = "American Indian Area-Tribal Subdivision/Remainder", tiger_file = "AITSN" }
+
+# Summary Level 252 - American Indian Area/Alaska Native Area (Reservation or Statistical Entity Only)
+#aiannh = { code = "252", name = "American Indian Area/Alaska Native Area (Reservation or Statistical Entity Only)", tiger_file = "AIANNH" }
+
+# Summary Level 254 - American Indian Area (Off-Reservation Trust Land Only)/Hawaiian Home Land
+#aiannh = { code = "254", name = "American Indian Area (Off-Reservation Trust Land Only)/Hawaiian Home Land", tiger_file = "AIANNH" }
+
+# Summary Level 256 - American Indian Area-Tribal Census Tract
+#aiannh = { code = "256", name = "American Indian Area-Tribal Census Tract", tiger_file = "AIANNH" }
+
+# Summary Level 258 - American Indian Area-Tribal Census Tract-Tribal Block Group
+#aiannh = { code = "258", name = "American Indian Area-Tribal Census Tract-Tribal Block Group", tiger_file = "AIANNH" }
+
+# Summary Level 310 - Metropolitan Statistical Area/Micropolitan Statistical Area
+cbsa = { code = "310", name = "Metropolitan Statistical Area/Micropolitan Statistical Area", tiger_file = "CBSA" }
+
+# Summary Level 314 - Metropolitan Statistical Area-Metropolitan Division
+#metdiv = { code = "314", name = "Metropolitan Statistical Area-Metropolitan Division", tiger_file = "METDIV" }
+
+# Summary Level 330 - Combined Statistical Area
+#csa = { code = "330", name = "Combined Statistical Area", tiger_file = "CSA" }
+
+# Summary Level 332 - Combined Statistical Area-Metropolitan Statistical Area/Micropolitan Statistical Area
+#csa = { code = "332", name = "Combined Statistical Area-Metropolitan Statistical Area/Micropolitan Statistical Area", tiger_file = "CSA" }
+
+# Summary Level 335 - Combined New England City and Town Area
+#csa = { code = "335", name = "Combined New England City and Town Area", tiger_file = "CSA" }
+
+# Summary Level 337 - Combined New England City and Town Area-New England City and Town Area
+#csa = { code = "337", name = "Combined New England City and Town Area-New England City and Town Area", tiger_file = "CSA" }
+
+# Summary Level 350 - New England City and Town Area
+#csa = { code = "350", name = "New England City and Town Area", tiger_file = "CSA" }
+
+# Summary Level 352 - New England City and Town Area-State-Principal City
+#csa = { code = "352", name = "New England City and Town Area-State-Principal City", tiger_file = "CSA" }
+
+# Summary Level 355 - New England City and Town Area (NECTA)-NECTA Division
+#csa = { code = "355", name = "New England City and Town Area (NECTA)-NECTA Division", tiger_file = "CSA" }
+
+# Summary Level 361 - State-New England City and Town Area-Principal City
+#csa = { code = "361", name = "State-New England City and Town Area-Principal City", tiger_file = "CSA" }
+
+# Summary Level 500 - State-Congressional District (111th)
+#cd = { code = "500", name = "State-Congressional District (111th)", tiger_file = "CD118" }
+
+# Summary Level 610 - State-State Legislative District (Upper Chamber)
+#sldu = { code = "610", name = "State-State Legislative District (Upper Chamber)", tiger_file = "SLDU" }
+
+# Summary Level 620 - State-State Legislative District (Lower Chamber)
+#sldl = { code = "620", name = "State-State Legislative District (Lower Chamber)", tiger_file = "SLDL" }
+
+# Summary Level 700 - State-County-Voting District/Remainder
+#vtd = { code = "700", name = "State-County-Voting District/Remainder", tiger_file = "VTD20" }
+
+# Summary Level 860 - 5-Digit ZIP code Tabulation Area
+zcta = { code = "860", name = "5-Digit ZIP code Tabulation Area", tiger_file = "ZCTA520" }
+
+# Summary Level 950 - State-School District (Elementary)/Remainder
+#elsd = { code = "950", name = "State-School District (Elementary)/Remainder", tiger_file = "ELSD" }
+
+# Summary Level 960 - State-School District (Secondary)/Remainder
+#scsd = { code = "960", name = "State-School District (Secondary)/Remainder", tiger_file = "SCSD" }
+
+# Summary Level 970 - State-School District (Unified)/Remainder
+#unsd = { code = "970", name = "State-School District (Unified)/Remainder", tiger_file = "UNSD" }
+
+# Additional TIGER file types that may be useful but don't map directly to summary levels
+# These are available in TIGER but not in the summary level documentation
+
+# Public Use Microdata Areas (PUMA)
+# puma = { code = "795", name = "Public Use Microdata Area", tiger_file = "PUMA20" }
+
+# Urban Areas
+#ua = { code = "400", name = "Urban Area", tiger_file = "UAC20" }
+
+# Tribal Block Groups
+#tbg = { code = "258", name = "Tribal Block Group", tiger_file = "TBG" }
+
+# Tribal Census Tracts
+#ttract = { code = "256", name = "Tribal Census Tract", tiger_file = "TTRACT" }

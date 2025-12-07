@@ -1,0 +1,24 @@
+# Core dependencies for Census ACS DuckDB Importer
+requests>=2.31.0
+urllib3>=2.0.0
+certifi>=2023.0.0
+charset-normalizer>=3.0.0
+idna>=3.0.0
+click>=8.1.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+structlog>=23.1.0
+tqdm>=4.66.0
+
+# Database and data processing
+duckdb==1.4.1
+pandas>=2.0.0
+numpy>=1.24.0
+geopandas>=0.14.0
+shapely>=2.0.0
+
+# Development and testing
+pytest>=7.4.0
+ruff>=0.1.0
